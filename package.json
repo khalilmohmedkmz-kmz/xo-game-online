@@ -1,0 +1,13 @@
+{
+  "name": "xo-realtime-backend",
+  "version": "1.0.0",
+  "description": "Tic-Tac-Toe with Node.js, Express, and Socket.io",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
